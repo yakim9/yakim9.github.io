@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费传奇网页免费传奇_传奇网页在线玩_传奇玩法攻略大全</title>
+<meta name="description" content="免费传奇网页版官方站点，提供免费传奇网页在线游玩入口、经典传奇玩法攻略、装备获取指南与版本更新资讯，无需下载即可体验热血传奇网页。">
+<meta name="keywords" content="免费传奇网页,免费传奇,传奇网页版,传奇在线玩,传奇攻略">
+<link rel="canonical" href="https://www.freelegends.example.com/">
+<meta property="og:title" content="免费传奇网页免费传奇_传奇网页在线玩_传奇玩法攻略大全">
+<meta property="og:description" content="免费传奇网页版官方站点，无需下载在线体验热血传奇，提供玩法攻略与版本资讯。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "免费传奇网页",
+  "url": "https://www.freelegends.example.com/",
+  "description": "免费传奇网页版在线游玩平台，提供传奇玩法攻略、装备获取指南与版本资讯。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.freelegends.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "免费传奇网页",
+  "url": "https://www.freelegends.example.com/",
+  "logo": "https://www.freelegends.example.com/logo.png",
+  "foundingDate": "2019",
+  "description": "专注免费传奇网页版体验的在线平台，服务广大传奇爱好者。"
+}
+</script>
+<style>
+:root{
+  --brand:#c8342b;
+  --brand-dark:#8f1f19;
+  --brand-light:#f9e3e0;
+  --accent:#d9a13b;
+  --ink:#1d2230;
+  --ink-soft:#4a5265;
+  --line:#e3e6ee;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(29,34,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:1.6rem}
+h3{font-size:1.15rem}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand-dark)}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-dark));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:.5px;
+}
+nav.main ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.search-box{
+  display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;
+  padding:.25rem .3rem .25rem .8rem;background:#fff;transition:border-color .2s;
+}
+.search-box:focus-within{border-color:var(--brand)}
+.search-box input{border:0;outline:0;font-size:.9rem;width:9.5rem;background:transparent;color:var(--ink);font-family:inherit}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .8rem;font-size:.85rem;cursor:pointer;font-family:inherit;
+  transition:background .2s,transform .15s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.search-box button:active{transform:scale(.96)}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1.05rem;cursor:pointer;color:var(--ink);
+}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#2a1f2e 0%,#5c1c1a 45%,#8f1f19 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(217,161,59,.35),transparent 55%),
+             radial-gradient(circle at 10% 90%,rgba(200,52,43,.4),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  padding:3.6rem 0 3.2rem;
+}
+.hero h1{font-size:2.35rem;letter-spacing:.5px;margin-bottom:.5em}
+.hero h1 span{color:var(--accent)}
+.hero .lead{color:#f3e6e4;font-size:1.05rem;max-width:34rem}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  border:0;cursor:pointer;font-family:inherit;transition:transform .15s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1a00}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(217,161,59,.35)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--accent)}
+.hero-stats div span{font-size:.85rem;color:#e5d3d1}
+.hero-visual{
+  border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.2);
+  box-shadow:0 24px 50px rgba(0,0,0,.35);transform:rotate(-1.2deg);
+}
+.hero-visual img{aspect-ratio:16/11;object-fit:cover;width:100%}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand);background:var(--brand-light);padding:.3rem .7rem;border-radius:999px;margin-bottom:.8rem;
+}
+.section-head p{color:var(--ink-soft);margin:0}
+.alt{background:#fff}
+
+/* Feature grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(29,34,48,.12);border-color:#f0c9c5}
+.card .ico{
+  width:2.6rem;height:2.6rem;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-light),#fff1ee);color:var(--brand-dark);
+  font-size:1.2rem;margin-bottom:.8rem;border:1px solid #f3d3cf;
+}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-soft);font-size:.93rem;margin:0}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.9rem}
+.tag{
+  font-size:.75rem;color:var(--brand-dark);background:var(--brand-light);
+  padding:.15rem .55rem;border-radius:999px;border:1px solid #f3d3cf;
+}
+
+/* Filter / games */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;cursor:pointer;font-family:inherit;color:var(--ink-soft);
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.game-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.game{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.game:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(29,34,48,.12)}
+.game img{aspect-ratio:16/10;object-fit:cover;width:100%;background:#eee}
+.game-body{padding:.95rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.game-body h3{font-size:1.02rem;margin:0}
+.game-body p{font-size:.88rem;color:var(--ink-soft);margin:0}
+.game-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .75rem;font-size:.83rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;gap:.35rem;align-items:center;font-family:inherit;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.fav-btn{
+  border:0;background:transparent;cursor:pointer;font-size:.83rem;color:var(--ink-soft);
+  padding:.3rem .4rem;border-radius:8px;font-family:inherit;transition:color .2s,background .2s;
+}
+.fav-btn:hover{background:var(--brand-light);color:var(--brand-dark)}
+.fav-btn.saved{color:var(--brand);font-weight:700}
+.empty-note{
+  display:none;padding:1rem;border:1px dashed var(--line);border-radius:12px;
+  color:var(--ink-soft);font-size:.92rem;text-align:center;
+}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.9rem;margin-bottom:.7rem;
+}
+.step h3{font-size:1rem}
+.step p{font-size:.88rem;color:var(--ink-soft);margin:0}
+
+/* Showcase */
+.showcase{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.shot{
+  border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff;
+  box-shadow:var(--shadow);position:relative;
+}
+.shot img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .4s}
+.shot:hover img{transform:scale(1.06)}
+.shot figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  background:linear-gradient(transparent,rgba(29,34,48,.85));
+  color:#fff;padding:1.4rem .9rem .7rem;font-size:.86rem;
+}
+
+/* FAQ */
+.faq{max-width:52rem}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:.98rem;font-weight:600;font-family:inherit;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .2s;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand)}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-item.open .faq-a{max-height:16rem}
+.faq-a p{padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.93rem;margin:0}
+
+/* Info split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center}
+.split .visual{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split .visual img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.news-list{list-style:none;padding:0;margin:0}
+.news-list li{
+  padding:.85rem 0;border-bottom:1px dashed var(--line);display:flex;gap:.9rem;align-items:flex-start;
+}
+.news-list li:last-child{border-bottom:0}
+.news-list .date{
+  flex:0 0 auto;font-size:.78rem;color:var(--brand-dark);background:var(--brand-light);
+  padding:.15rem .5rem;border-radius:7px;margin-top:.15rem;
+}
+.news-list .t{font-size:.94rem}
+.news-list .t small{display:block;color:var(--ink-soft);font-size:.82rem;margin-top:.15rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#2a1f2e,#8f1f19);
+  color:#fff;border-radius:20px;padding:2.2rem;display:flex;
+  align-items:center;justify-content:space-between;gap:1.6rem;flex-wrap:wrap;
+}
+.cta-band h2{color:#fff;margin:0 0 .3rem;font-size:1.5rem}
+.cta-band p{margin:0;color:#ecd9d7;max-width:38rem}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+
+/* Footer */
+footer.site{
+  background:#161a26;color:#c9cfdb;padding:2.6rem 0 1.6rem;margin-top:3rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.45rem;font-size:.88rem}
+footer.site a:hover{color:var(--accent)}
+.footer-brand p{font-size:.88rem;color:#98a1b2;max-width:22rem}
+.copyright{
+  border-top:1px solid #252b3a;margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8791a4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#1d2230;color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+  box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(20,24,36,.55);display:none;
+  align-items:center;justify-content:center;z-index:150;padding:1rem;
+}
+.modal.show{display:flex}
+.modal-card{
+  background:#fff;border-radius:16px;padding:1.6rem;width:min(30rem,94vw);
+  box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal-card h3{margin-bottom:.5rem}
+.modal-card p{color:var(--ink-soft);font-size:.92rem}
+.modal-close{
+  position:absolute;top:.8rem;right:.9rem;border:0;background:transparent;
+  font-size:1.3rem;cursor:pointer;color:var(--ink-soft);line-height:1;padding:.2rem .4rem;border-radius:8px;
+}
+.modal-close:hover{background:var(--brand-light);color:var(--brand-dark)}
+.author-row{display:flex;gap:.9rem;align-items:center;margin-bottom:.9rem}
+.author-row img{width:3.4rem;height:3.4rem;border-radius:50%;object-fit:cover;border:2px solid var(--brand-light)}
+.author-row strong{display:block}
+.author-row span{font-size:.82rem;color:var(--ink-soft)}
+
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(200,52,43,.4);opacity:0;pointer-events:none;transition:all .3s;z-index:120;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 2.4rem}
+  .hero h1{font-size:2rem}
+  .hero-visual{transform:none}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .game-list{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .showcase{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  h2{font-size:1.35rem}
+  .nav-wrap{flex-wrap:wrap}
+  .menu-toggle{display:inline-flex}
+  nav.main{
+    display:none;width:100%;order:3;border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.65rem .8rem}
+  .nav-actions{order:2}
+  .search-box input{width:6.5rem}
+  .hero h1{font-size:1.65rem}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div strong{font-size:1.2rem}
+  .grid-3,.grid-2,.game-list,.showcase,.steps{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.5rem}
+  section{padding:2.3rem 0}
+  .hero-visual{order:-1}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="免费传奇网页 首页">
+      <span class="mark" aria-hidden="true">传</span>
+      <span>免费传奇网页</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <div class="nav-actions">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜索传奇玩法" aria-label="输入关键词搜索">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#games">网页传奇</a></li>
+        <li><a href="#guide">新手攻略</a></li>
+        <li><a href="#showcase">实景画面</a></li>
+        <li><a href="#news">版本资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <h1>免费传奇网页，打开浏览器即战<span>热血沙城</span></h1>
+        <p class="lead">免费传奇网页版无需下载安装，点开网页即可进入经典传奇世界。我们为传奇爱好者整理了三端互通的免费传奇网页入口、新手快速上手攻略、装备与副本玩法解析，以及每周版本动态，让碎片时间也能随时上线打怪爆装。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#games">进入免费传奇网页</a>
+          <a class="btn btn-ghost" href="#guide">查看新手攻略</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>18秒</strong><span>平均进入时间</span></div>
+          <div><strong>3200+</strong><span>每日在线玩家</span></div>
+          <div><strong>46件</strong><span>经典装备复刻</span></div>
+          <div><strong>3端</strong><span>手机电脑同步</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/legendhero/900/620" alt="免费传奇网页版中的沙城与战士群战画面" loading="eager" width="900" height="620">
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">平台特色</span>
+        <h2>为什么玩家选择免费传奇网页在线玩</h2>
+        <p>免费传奇网页把经典版本的门槛降到最低：不装客户端、不占本地空间、不绑定高配硬件。下面四项能力，是这个平台在众多传奇网页版本中保持稳定口碑的关键。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>即点即玩，无需下载</h3>
+          <p>免费传奇网页基于云渲染与流式加载，第一次打开页面只需完成一段简短加载，之后再次登录可直接进入角色选择界面，弱网环境下也能保持基本战斗流畅度。</p>
+          <div class="tags"><span class="tag">网页直开</span><span class="tag">云渲染</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>免费玩家同等成长</h3>
+          <p>免费传奇不设付费门槛，主线任务、日常副本、行会战与野外BOSS均向全体玩家开放，装备掉落完全由鼠标与运气决定，零元玩家同样能参与沙城争夺。</p>
+          <div class="tags"><span class="tag">零门槛</span><span class="tag">公平掉落</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>手机电脑进度同步</h3>
+          <p>自由传奇网页采用同一账号体系，手机浏览器、平板与电脑端数据互通。白天在手机上做日常，晚上回到家打开电脑继续打行会战，角色等级与背包物品实时保持一致。</p>
+          <div class="tags"><span class="tag">多端互通</span><span class="tag">实时存档</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🗺️</div>
+          <h3>经典地图完整复刻</h3>
+          <p>从比奇城到盟重土城，从祖玛寺庙到赤月峡谷，免费传奇网页保留了老玩家熟悉的地图结构与怪物配置，新增一键寻路与自动拾取辅助，降低重复操作负担。</p>
+          <div class="tags"><span class="tag">经典复刻</span><span class="tag">一键寻路</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>行会社交体系完善</h3>
+          <p>行会仓库、攻城报名、组队喊话与好友赠送都在网页内直接完成。免费传奇网页特别优化了移动端聊天栏，长按可快速发送坐标，方便队友第一时间集结。</p>
+          <div class="tags"><span class="tag">行会战</span><span class="tag">组队喊话</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔒</div>
+          <h3>账号安全与反外挂</h3>
+          <p>登录采用手机验证码与人脸二次校验，异常登录会即时提醒；服务端部署行为分析模型，对自动加速与非法多开进行限制，保障免费传奇网页内的正常游戏秩序。</p>
+          <div class="tags"><span class="tag">安全登录</span><span class="tag">反外挂</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="games">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">在线入口</span>
+        <h2>免费传奇网页热门版本与在线体验</h2>
+        <p>按玩法类型筛选适合你的免费传奇网页版本。点击标签可即时过滤，列表中的点赞与收藏状态仅在本机保存，方便下次回来继续体验。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="玩法筛选">
+        <button class="chip active" data-filter="all">全部版本</button>
+        <button class="chip" data-filter="合击">合击</button>
+        <button class="chip" data-filter="单职业">单职业</button>
+        <button class="chip" data-filter="复古">复古</button>
+        <button class="chip" data-filter="高爆">高爆</button>
+      </div>
+
+      <div class="game-list" id="gameList">
+        <article class="game" data-cat="复古 合击">
+          <img src="https://picsum.photos/seed/leg1/640/400" alt="免费传奇网页复古合击版本的比奇城门口实景" loading="lazy" width="640" height="400">
+          <div class="game-body">
+            <h3>玛法复古合击版</h3>
+            <p>经典1.76框架，保留三职业基础数值，新增英雄合击技能。免费传奇网页入口支持一键组队，适合怀念老版本节奏的玩家。</p>
+            <div class="game-foot">
+              <button class="like-btn" data-base="238" aria-pressed="false">👍 <span>238</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="game" data-cat="单职业">
+          <img src="https://picsum.photos/seed/leg2/640/400" alt="免费传奇网页单职业版本中的群怪战斗场景" loading="lazy" width="640" height="400">
+          <div class="game-body">
+            <h3>烈火单职业</h3>
+            <p>单一职业多技能分支，装备全靠打怪获取。副本刷新稳定，免费传奇网页在线玩时可开启自动战斗，适合上班间隙挂机。</p>
+            <div class="game-foot">
+              <button class="like-btn" data-base="412" aria-pressed="false">👍 <span>412</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="game" data-cat="高爆">
+          <img src="https://picsum.photos/seed/leg3/640/400" alt="免费传奇网页高爆版本的装备掉落提示界面" loading="lazy" width="640" height="400">
+          <div class="game-body">
+            <h3>雷霆高爆版</h3>
+            <p>BOSS爆率提升，小怪也有机会掉落高级装备。免费传奇网页版本内嵌掉落记录查询，方便核对每一次稀有待产出。</p>
+            <div class="game-foot">
+              <button class="like-btn" data-base="586" aria-pressed="false">👍 <span>586</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="game" data-cat="合击 高爆">
+          <img src="https://picsum.photos/seed/leg4/640/400" alt="免费传奇网页合击版本的行会攻城集结画面" loading="lazy" width="640" height="400">
+          <div class="game-body">
+            <h3>沙城合击竞技</h3>
+            <p>以行会攻城为核心的长线版本，每日固定时段开放夺龙之战。免费传奇网页支持语音指令预设，指挥调度更省力。</p>
+            <div class="game-foot">
+              <button class="like-btn" data-base="341" aria-pressed="false">👍 <span>341</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="game" data-cat="复古">
+          <img src="https://picsum.photos/seed/leg5/640/400" alt="免费传奇网页复古版本中的赤月峡谷地图" loading="lazy" width="640" height="400">
+          <div class="game-body">
+            <h3>赤月怀旧复古</h3>
+            <p>地图原味还原，取消大部分快捷传送，强调探索感。适合喜欢手动跑图、慢慢积累的免费传奇网页长期玩家。</p>
+            <div class="game-foot">
+              <button class="like-btn" data-base="196" aria-pressed="false">👍 <span>196</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="game" data-cat="单职业 高爆">
+          <img src="https://picsum.photos/seed/leg6/640/400" alt="免费传奇网页单职业版本的 boss 战场面" loading="lazy" width="640" height="400">
+          <div class="game-body">
+            <h3>王者单职高爆</h3>
+            <p>单职业玩法叠加高爆率设定，前期成长节奏快。免费传奇网页在线玩无需下载客户端，手机端也能流畅释放连招。</p>
+            <div class="game-foot">
+              <button class="like-btn" data-base="455" aria-pressed="false">👍 <span>455</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">当前筛选条件下暂无匹配的免费传奇网页版本，请尝试切换其他标签。</p>
+    </div>
+  </section>
+
+  <section id="guide" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">新手攻略</span>
+        <h2>免费传奇网页入门四步走</h2>
+        <p>第一次接触免费传奇网页的玩家，按以下顺序推进，一般三天内就能跟上大部队的等级与装备节奏。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选择职业与服务器</h3>
+          <p>战士近战爆发、法师群体输出、道士持续消耗，新手推荐先体验道士或法师，容错更高。服务器建议选择开服一周内的新区，物价与组队氛围更友好。</p>
+        </article>
+        <article class="step">
+          <h3>跟主线拿到第一套装备</h3>
+          <p>进入免费传奇网页后优先完成主线任务，任务链会依次赠送基础首饰与武器。不要急于打高级怪，把等级推进到三十级左右再考虑野外挂机。</p>
+        </article>
+        <article class="step">
+          <h3>加入行会参与日常</h3>
+          <p>行会能领取额外经验加成与药品补贴。每日的押镖、除魔与行会副本是免费传奇网页里性价比最高的产出途径，建议固定时段上线完成。</p>
+        </article>
+        <article class="step">
+          <h3>瞄准目标副本刷稀装</h3>
+          <p>三十级后开始挑战祖玛与黄泉副本，注意查看掉落记录。免费传奇网页在线玩时可开启拾取过滤，避免背包被低价值物品占满。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="showcase">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">实景画面</span>
+        <h2>免费传奇网页画面与场景速览</h2>
+        <p>以下画面来自免费传奇网页正式服的日常游戏过程，涵盖攻城、刷怪与野外探索三类典型场景。</p>
+      </div>
+      <div class="showcase">
+        <figure class="shot">
+          <img src="https://picsum.photos/seed/sc1/720/540" alt="免费传奇网页攻城战中的城门口混战画面" loading="lazy" width="720" height="540">
+          <figcaption>沙城攻城战·城门口混战，行会指挥统一喊话集结</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://picsum.photos/seed/sc2/720/540" alt="免费传奇网页野外地图中的群怪刷经验画面" loading="lazy" width="720" height="540">
+          <figcaption>猪洞野外刷怪·群攻清场，经验与掉落同步结算</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://picsum.photos/seed/sc3/720/540" alt="免费传奇网页 boss 战中的技能特效画面" loading="lazy" width="720" height="540">
+          <figcaption>世界BOSS·赤月恶魔，全行会成员共同伤害分摊</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt">
+    <div class="container">
+      <div class="split">
+        <div class="visual">
+          <img src="https://picsum.photos/seed/news/800/600" alt="免费传奇网页版本更新说明与活动公告配图" loading="lazy" width="800" height="600">
+        </div>
+        <div>
+          <span class="kicker">版本资讯</span>
+          <h2>免费传奇网页近期动态</h2>
+          <p>平台每周整理免费传奇网页的版本调整、活动排期与装备平衡说明，帮助玩家提前规划上线时间与资源投入。</p>
+          <ul class="news-list">
+            <li>
+              <span class="date">12-03</span>
+              <span class="t">冬季攻城季开启
+                <small>连续四周开放攻城报名，胜利行会将获得专属沙城旗帜与仓库扩容。</small>
+              </span>
+            </li>
+            <li>
+              <span class="date">11-28</span>
+              <span class="t">手机端操作优化
+                <small>技能轮盘位置可自定义，免费传奇网页移动端新增自动喝药阈值设置。</small>
+              </span>
+            </li>
+            <li>
+              <span class="date">11-21</span>
+              <span class="t">高爆版本掉落调整
+                <small>雷霆高爆版中级BOSS稀有掉落率微调，并同步上线掉落记录导出功能。</small>
+              </span>
+            </li>
+            <li>
+              <span class="date">11-15</span>
+              <span class="t">行会副本难度分层
+                <small>新增简单与挑战两档难度，免费传奇网页新手行会可先积累基础物资。</small>
+              </span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于免费传奇网页的常见问题</h2>
+        <p>点击问题可展开答案，如果仍有疑问，可通过页面底部的联系方式反馈。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费传奇网页真的是永久免费吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>是的。免费传奇网页的进入、角色创建、主线任务与绝大部分玩法都不收取费用。平台仅提供可选的便捷道具，不影响战斗数值平衡，免费玩家完整参与沙城与行会战。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机浏览器为什么能流畅运行？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>免费传奇网页采用云端渲染，你的设备负责接收画面并回传操作指令，因此对本地硬件要求很低，几年前的老手机也能正常进入游戏页面。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">账号数据会丢失吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>角色数据保存在服务器端，与登录账号绑定。换设备登录同一账号即可继续游戏。建议绑定手机号并开启验证码登录，最大程度保障账号安全。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新手应该优先练哪个职业？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>如果偏好单刷和悠闲节奏，道士是最稳妥的选择；追求刷怪效率可以选法师；喜欢正面冲锋与攻城对抗则推荐战士。免费传奇网页内支持后期转职，初期不必过度纠结。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">网页版能与手机版一起组队吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以。免费传奇网页与移动端共用同一服务器，互为好友的玩家不受设备类型限制，可自由组队、共刷副本并共同参与行会攻城。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta" style="padding-top:0">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>现在就去免费传奇网页体验热血</h2>
+          <p>无需下载、无需等待，选一个喜欢的版本，直接进入沙城战场。把网页加入收藏，下次上线更快一步。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#games">立即开始游玩</a>
+          <button class="btn btn-ghost" id="shareBtn">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>免费传奇网页</h4>
+        <p>专注传奇类的在线网页平台，提供免费传奇网页入口、玩法攻略与版本资讯，让经典热血随时可及。</p>
+      </div>
+      <div>
+        <h4>快捷导航</h4>
+        <ul>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#games">网页传奇</a></li>
+          <li><a href="#guide">新手攻略</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>玩法专题</h4>
+        <ul>
+          <li><a href="#games">合击玩法解析</a></li>
+          <li><a href="#games">单职业成长路线</a></li>
+          <li><a href="#guide">装备获取指南</a></li>
+          <li><a href="#news">版本更新说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>玩家服务</h4>
+        <ul>
+          <li><a href="#faq">账号安全说明</a></li>
+          <li><a href="#" id="authorLink">编辑团队</a></li>
+          <li><a href="#" id="copyBtn">复制本页链接</a></li>
+          <li><a href="#cta">反馈建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 免费传奇网页 · 保留所有权利</span>
+      <span>本站内容为免费传奇网页玩家攻略参考，仅供娱乐阅读</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-card">
+    <button class="modal-close" data-close aria-label="关闭">×</button>
+    <h3 id="authorTitle">编辑团队简介</h3>
+    <div class="author-row">
+      <img src="https://picsum.photos/seed/editor/160/160" alt="免费传奇网页栏目主编头像" width="160" height="160">
+      <div>
+        <strong>传奇老周</strong>
+        <span>栏目主编 · 十年传奇玩法研究</span>
+      </div>
+    </div>
+    <p>长期跟踪各类传奇版本数值变化，负责免费传奇网页攻略栏目的内容策划与校验，所有掉落率与等级节奏说明均以当前线上版本实测为准。</p>
+  </div>
+</div>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var games = Array.prototype.slice.call(document.querySelectorAll('.game'));
+  var emptyNote = document.getElementById('emptyNote');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    games.forEach(function(g){
+      var cat = g.getAttribute('data-cat') || '';
+      var text = g.textContent.toLowerCase();
+      var matchCat = currentFilter === 'all' || cat.indexOf(currentFilter) !== -1;
+      var matchKw = !kw || text.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      g.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+  }
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    if(searchInput.value.trim()){
+      showToast('已按“' + searchInput.value.trim() + '”筛选免费传奇网页版本');
+    }
+    document.getElementById('games').scrollIntoView({behavior:'smooth'});
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? base + 1 : base;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，下次可在本机继续查看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var modal = document.getElementById('authorModal');
+  document.getElementById('authorLink').addEventListener('click', function(e){
+    e.preventDefault();
+    modal.classList.add('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal || e.target.hasAttribute('data-close')){
+      modal.classList.remove('show');
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+
+  /* 分享与复制 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享给队友吧');
+      }, function(){
+        showToast('分享链接：' + url);
+      });
+    } else {
+      showToast('分享链接：' + url);
+    }
+  });
+  document.getElementById('copyBtn').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      });
+    } else {
+      showToast('本页链接：' + url);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
